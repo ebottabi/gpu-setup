@@ -1,0 +1,6 @@
+.env
+.venv/
+.venv-bootstrap/
+.venv-serve/
+outputs/
+logs/
